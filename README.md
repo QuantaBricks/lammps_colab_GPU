@@ -110,4 +110,4 @@ ninja -j"$(nproc)"
 ## Install
 
 ```bash
-pip install  ht
+pip install https://github.com/QuantaBricks/lammps_colab_GPU/releases/download/t4/lammps_kokkos_cuda_colab_t4-0.0.0-cp312-cp312-linux_x86_64.whl
